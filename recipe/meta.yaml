@@ -3,7 +3,7 @@
 
 package:
   name: r-tfisher
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 48f3bf75b62d59561d39097862c9d2861afae5130ec8dcc1f6334fa1607a8584
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
